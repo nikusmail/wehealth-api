@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "wehealth-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "b273ce70-cc97-4bd1-9cdf-8e603d0c94c5",
+			"database_name": "wehealth-users"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
